@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sleep Awareness Campaign</title>
   <link href="https://fonts.googleapis.com/css2?family=Aileron:wght@400;700&family=Work+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
   <style>
     body {
       margin: 0;
@@ -12,77 +13,105 @@
       background: #e3e2de;
       color: #1351aa;
     }
+
     header {
       background: #1351aa;
       color: #e3e2de;
-      padding: 30px;
+      padding: 50px 20px;
       text-align: center;
     }
-    h1, h2, h3 {
+
+    h1 {
       font-family: 'Aileron', sans-serif;
-      margin: 20px 0 10px 0;
+      font-size: 3rem;
+      margin: 0;
     }
+
     .slogan {
-      font-size: 1.8rem;
+      font-size: 1.6rem;
       font-weight: bold;
       margin-top: 10px;
+      background: #e3e2de;
+      color: #1351aa;
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 12px;
     }
+
     section {
       padding: 40px 20px;
-      max-width: 900px;
+      max-width: 1000px;
       margin: auto;
     }
-    .solutions div {
-      margin-bottom: 15px;
-    }
+
+    /* Sleep Checker */
     .checker {
       background: #1351aa20;
-      padding: 20px;
+      padding: 25px;
       border-radius: 10px;
     }
+
     label {
       display: block;
       margin-top: 10px;
     }
+
     input, select {
       padding: 8px;
       width: 100%;
       max-width: 300px;
       margin-top: 5px;
     }
+
     button {
       margin-top: 15px;
-      padding: 10px 20px;
+      padding: 10px 25px;
       border: none;
       background: #1351aa;
       color: #e3e2de;
       cursor: pointer;
       border-radius: 6px;
+      font-size: 1rem;
     }
-    .posts {
-      margin-top: 40px;
-      background: #1351aa20;
-      padding: 20px;
+
+    #result {
+      margin-top: 15px;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    /* Posters grid */
+    .posters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    .posters-grid img {
+      width: 100%;
       border-radius: 10px;
+      box-shadow: 0px 3px 7px #00000030;
     }
+
+    /* Solutions */
+    .solutions div {
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+
+    /* Footer */
     footer {
       background: #1351aa;
       color: #e3e2de;
-      padding: 20px;
+      padding: 30px 20px;
       text-align: center;
       margin-top: 40px;
-    }
-    .footer-inputs input {
-      width: 90%;
-      max-width: 400px;
-      margin: 6px auto;
-      padding: 8px;
-      border-radius: 5px;
-      border: none;
-      display: block;
+      font-size: 1rem;
     }
   </style>
 </head>
+
 <body>
 
 <header>
@@ -90,85 +119,102 @@
   <div class="slogan">Better SLEEP. Better YOU.</div>
 </header>
 
+
+<!-- Sleep Check Section -->
 <section id="sleep-check" class="checker">
   <h2>Check Your Sleep Quality</h2>
+
   <label>Age:
     <input type="number" id="age" />
   </label>
+
   <label>Gender:
     <select id="gender">
       <option value="man">Man</option>
       <option value="woman">Woman</option>
+      <option value="Diferent">Diferent</option>
     </select>
   </label>
+
   <label>Hours Slept:
     <input type="number" id="hours" />
   </label>
+
   <button onclick="checkSleep()">Check</button>
   <p id="result"></p>
 </section>
 
+
+<!-- About the Problem -->
 <section id="about">
   <h2>About the Problem</h2>
   <p>
-    Teenagers today sleep far less than their bodies and minds need. Late-night scrolling, stress from school,
-    and irregular routines slowly drain energy, focus, and overall wellbeing. Quality sleep fuels creativity,
-    growth, mood, and performance — without it, everything feels harder.
+    Teenagers today are sleeping far less than what their bodies and minds truly need.  
+    Late-night scrolling, academic stress, and chaotic routines slowly drain focus, energy,  
+    motivation, and emotional stability.  
     <br><br>
-    Our mission is to help you understand how powerful sleep truly is, and inspire you to build healthier
-    habits that make every day feel easier, brighter, and more balanced.
+    Good sleep isn't just “rest" — it’s the foundation of growth, confidence, mood, creativity,  
+    and overall mental health. We're here to raise awareness and inspire better habits that make  
+    every day easier, healthier, and brighter.
   </p>
 </section>
 
+
+<!-- Posters Section -->
 <section class="posts">
   <h2>Posters</h2>
-  <div id="post1"><img src="Snímka obrazovky 2025-12-07 124635.png" alt=""></div>
-  <div id="post2" style="margin-top:20px;"><img src="Snímka obrazovky 2025-12-07 124642.png" alt=""></div>
+
+  <div class="posters-grid">
+    <img src="poster1.png" alt="Poster 1">
+    <img src="poster2.png" alt="Poster 2">
+    <img src="poster3.png" alt="Poster 3">
+    <img src="poster4.png" alt="Poster 4">
+  </div>
 </section>
 
 
-
+<!-- Solutions -->
 <section id="solutions" class="solutions">
   <h2>Solutions</h2>
-  <div>Keep a consistent sleep schedule</div>
-  <div>Limit screen time before bed</div>
-  <div>Create a relaxing bedtime routine</div>
-  <div>Make your bedroom dark, quiet, and cool</div>
-  <div>Track your sleep to see what works best</div>
+  <div>• Keep a consistent sleep schedule</div>
+  <div>• Limit screen time before bed</div>
+  <div>• Create a relaxing bedtime routine</div>
+  <div>• Make your bedroom dark, quiet, and cool</div>
+  <div>• Track your sleep to understand what works best</div>
 </section>
 
-</section>
 
-
-
-
+<!-- Footer -->
 <footer>
- 
-  <div class="footer-info">
-    <p><strong>Kontakt:</strong></p>
-    <p>Sleepy Awareness Team</p>
-    <p>Adresa: Hlavná 1, Bratislava</p>
-    <p>Email: sleepy@team.com</p>
-    <p>Instagram: @sleepy_campaign</p>
-     <p>All rights reserved by Sleepy © </p>
-  </div>
+  <p><strong>Kontakt:</strong></p>
+  <p>Sleepy Awareness Team</p>
+  <p>Adresa: Hlavná 1, Bratislava</p>
+  <p>Email: sleepy@team.com</p>
+  <p>Instagram: @sleepy_campaign</p>
 </footer>
+
 
 <script>
 function checkSleep() {
   const hrs = Number(document.getElementById('hours').value);
   const gender = document.getElementById('gender').value;
-  const label = gender === 'woman' ? 'girl' : 'boy';
+
+  let label = '';
+
+  if (gender === 'man') label = 'boy';
+  else if (gender === 'woman') label = 'girl';
+  else label = 'idk';
 
   let msg = '';
-  if (hrs > 8) msg = 'good ' + label;
-  else if (hrs >= 7) msg = 'not bad';
-  else msg = 'bad ' + label;
+
+  if (hrs > 8) msg = '🌙✨ good ' + label;
+  else if (hrs >= 7) msg = '😌 not bad';
+  else msg = '⚠️😴 bad ' + label;
 
   document.getElementById('result').textContent = msg;
 }
 </script>
 
+
 </body>
 </html>
-
